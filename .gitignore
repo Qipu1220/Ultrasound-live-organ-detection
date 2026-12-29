@@ -1,0 +1,13 @@
+.data/
+.env
+*.log
+.DS_Store
+__pycache__/
+.venv/
+.pytest_cache/
+.ruff_cache/
+node_modules/
+dist/
+third_party/clarius-cast/*/
+tools/cast-smoke/sdk/
+tools/cast-smoke/cast_smoke

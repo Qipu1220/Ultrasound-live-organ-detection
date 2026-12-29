@@ -1,0 +1,68 @@
+{
+  "phases": [
+    {
+      "frames": 3,
+      "score": [
+        0.4,
+        0.5
+      ],
+      "center": [
+        0.5,
+        0.5
+      ],
+      "size": [
+        0.5,
+        0.45
+      ],
+      "view_type": "lld_trans"
+    },
+    {
+      "frames": 3,
+      "score": [
+        0.85,
+        0.9
+      ],
+      "center": [
+        0.5,
+        0.5
+      ],
+      "size": [
+        0.5,
+        0.45
+      ],
+      "view_type": "lld_trans"
+    },
+    {
+      "frames": 3,
+      "score": [
+        0.4,
+        0.5
+      ],
+      "center": [
+        0.5,
+        0.5
+      ],
+      "size": [
+        0.5,
+        0.45
+      ],
+      "view_type": "lld_long"
+    },
+    {
+      "frames": 30,
+      "score": [
+        0.85,
+        0.9
+      ],
+      "center": [
+        0.5,
+        0.5
+      ],
+      "size": [
+        0.5,
+        0.45
+      ],
+      "view_type": "lld_long"
+    }
+  ]
+}

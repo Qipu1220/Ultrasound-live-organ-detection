@@ -1,0 +1,36 @@
+// The part of the KServe v2 API used here. Field numbers must match Triton's grpc_service.proto.
+// Regenerate with: make proto
+syntax = "proto3";
+package inference;
+
+service GRPCInferenceService {
+  rpc ServerLive(ServerLiveRequest) returns (ServerLiveResponse) {}
+  rpc ModelInfer(ModelInferRequest) returns (ModelInferResponse) {}
+}
+
+message ServerLiveRequest {}
+message ServerLiveResponse { bool live = 1; }
+
+message InferTensorContents { repeated bytes bytes_contents = 8; }
+
+message ModelInferRequest {
+  message InferInputTensor {
+    string name = 1;
+    string datatype = 2;
+    repeated int64 shape = 3;
+  }
+  message InferRequestedOutputTensor { string name = 1; }
+  string model_name = 1;
+  repeated InferInputTensor inputs = 5;
+  repeated InferRequestedOutputTensor outputs = 6;
+  repeated bytes raw_input_contents = 7;
+}
+
+message ModelInferResponse {
+  message InferOutputTensor {
+    string name = 1;
+    InferTensorContents contents = 5;
+  }
+  repeated InferOutputTensor outputs = 5;
+  repeated bytes raw_output_contents = 6;
+}
